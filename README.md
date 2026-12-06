@@ -33,21 +33,3 @@
 | [**Android-Touch-Helper**](https://github.com/zfdang/Android-Touch-Helper) | **开屏跳过 (AdSkip)**<br/>基于 Android 无障碍服务的开屏广告自动跳过助手，免 root，支持关键字、控件 ID、屏幕坐标等匹配策略。<br/>*An Android assistant for automatically skipping app splash ads via Accessibility Service without root.*<br/>🌐 [项目主页 / Website](https://touchhelper.zfdang.com/) | `Java` `Accessibility` | ![Stars](https://img.shields.io/github/stars/zfdang/Android-Touch-Helper?style=flat-square&color=yellow) |
 | [**chinese-lunar-calendar-for-mac**](https://github.com/zfdang/chinese-lunar-calendar-for-mac) | **Mac 状态栏万年历**<br/>轻量级 macOS 状态栏万年历，含农历、节气、法定节假日调休安排及自定义纪念日提醒。<br/>*Lightweight menu-bar lunar calendar with Chinese statutory holidays and anniversaries.*<br/>🌐 [项目主页 / Website](https://calendar.zfdang.com/) | `Objective-C` `macOS` | ![Stars](https://img.shields.io/github/stars/zfdang/chinese-lunar-calendar-for-mac?style=flat-square&color=yellow) |
 | [**zSMTH-Android**](https://github.com/zfdang/zSMTH-Android) | **水木社区 Android 客户端**<br/>清爽无广告的水木清华 BBS 客户端，支持图文混排、GIF 动图、Exif、消息推送及版面快速搜索。<br/>*Clean, ad-free Android client for NewSMTH (Tsinghua BBS) with inline media and notifications.*<br/>🌐 [项目主页 / Website](https://zsmth.zfdang.com/) | `Java` `Android` | ![Stars](https://img.shields.io/github/stars/zfdang/zSMTH-Android?style=flat-square&color=yellow) |
-
----
-
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zfdang&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=zfdang&show_icons=true&theme=default&hide_border=true">
-    <img alt="Zhengfa Dang's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=zfdang&show_icons=true&hide_border=true" />
-  </picture>
-  &nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zfdang&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zfdang&layout=compact&theme=default&hide_border=true">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zfdang&layout=compact&hide_border=true" />
-  </picture>
-</div>
